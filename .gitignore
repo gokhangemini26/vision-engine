@@ -1,0 +1,24 @@
+node_modules/
+dist/
+
+.env
+.env.local
+
+.vscode/
+
+*.log
+
+# Python / Blender cache
+__pycache__/
+*.pyc
+*.blend1
+
+# Generated heavy assets
+public/assets/generated/*/v*/
+
+# Keep metadata
+!public/assets/generated/**/latest.json
+
+.DS_Store
+
+temp/
